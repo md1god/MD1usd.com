@@ -18,7 +18,11 @@ jobs:
           node-version: '24'
           cache: 'npm'
       - name: Install dependencies
-        run: npm ci
+        run: |
+          # npm ci hard-fails when package.json and the lockfile drift apart
+          # (seen during Dependabot bursts: two Deploy runs died here in ~8s).
+          # Regenerate the lockfile from package.json once and retry exactly.
+          npm ci || { echo "::warning::npm ci failed; regenerating lockfile from package.json and retrying once"; npm install --package-lock-only --ignore-scripts && npm ci; }
       - name: Build
         run: npm run build
       - name: Generate SPA route entry points
