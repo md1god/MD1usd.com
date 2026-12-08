@@ -18,7 +18,7 @@ const HubServices: React.FC = () => (
         <h1 className="text-5xl md:text-6xl font-bold text-white mb-6">أدوات مفتوحة، خدمات حقيقية</h1>
         <p className="text-lg md:text-xl text-gray-300 max-w-3xl mx-auto leading-relaxed">صفحة مستقلة داخل منظومة MD1USD لعرض الأدوات والخدمات الرقمية المفتوحة. الكود الأساسي متاح، والدخل المشروع يأتي من الإعداد والاستضافة والتخصيص والرعاية.</p>
         <div className="flex gap-4 justify-center flex-wrap mt-8">
-          <a href="https://mdm1.org/pages/hub-services.html" target="_blank" rel="noreferrer" className="btn-primary">زيارة MDM1 Hub ↗</a>
+          <a href="https://mdm1.org/pages/hub-services.html" target="_blank" rel="noopener noreferrer" className="btn-primary">زيارة MDM1 Hub ↗</a>
           <a href="mailto:info@md1usd.com?subject=MDM1%20Hub%20Partnership" className="btn-secondary">طلب شراكة</a>
         </div>
       </div>
