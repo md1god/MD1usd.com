@@ -50,6 +50,7 @@ const Privacy = lazy(() => import('./pages/Privacy'));
 const Terms = lazy(() => import('./pages/Terms'));
 const Guides = lazy(() => import('./pages/Guides'));
 const GuideArticle = lazy(() => import('./pages/GuideArticle'));
+const NotFound = lazy(() => import('./pages/NotFound'));
 
 import './styles/globals.css';
 
@@ -147,6 +148,7 @@ const AppShell: React.FC = () => {
               {/* Legal */}
               <Route path="/privacy" element={<Privacy />} />
               <Route path="/terms" element={<Terms />} />
+              <Route path="*" element={<NotFound />} />
             </Routes>
           </Suspense>
         </main>

@@ -85,8 +85,8 @@ const Contact: React.FC = () => {
             <h3 className="text-lg font-bold text-red-400 mb-2">تحذير من الاحتيال</h3>
             <p className="text-gray-300 text-sm leading-loose">
               لا نطلب منك أبدًا كلمات المرور أو عبارة الاسترداد أو المفاتيح الخاصة، ولا نعد بأرباح مضمونة. تجاهل أي حساب يطلب منك تحويل
-              أموال أو مشاركة معلومات حساسة باسم المشروع. راجع <a className="text-blue-400 underline" href="/privacy/">سياسة الخصوصية</a> و
-              <a className="text-blue-400 underline" href="/terms/"> الشروط والأحكام</a>.
+              أموال أو مشاركة معلومات حساسة باسم المشروع. راجع <a className="text-blue-400 underline" href="/privacy">سياسة الخصوصية</a> و
+              <a className="text-blue-400 underline" href="/terms"> الشروط والأحكام</a>.
             </p>
           </div>
         </div>

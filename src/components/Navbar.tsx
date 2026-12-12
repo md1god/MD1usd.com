@@ -3,6 +3,7 @@ import { Link } from 'react-router-dom';
 
 const Navbar: React.FC = () => {
   const [isOpen, setIsOpen] = useState(false);
+  const [openIdx, setOpenIdx] = useState<number | null>(null);
 
   const menuItems = [
     { label: 'الرئيسية', path: '/' },
@@ -94,13 +95,23 @@ const Navbar: React.FC = () => {
         {/* Desktop Menu */}
         <div className="hidden lg:flex gap-8">
           {menuItems.map((item, index) => (
-            <div key={index} className="relative group">
+            <div
+              key={index}
+              className="relative group"
+              onMouseEnter={() => setOpenIdx(index)}
+              onMouseLeave={() => setOpenIdx(null)}
+            >
               {item.submenu ? (
                 <>
-                  <button className="hover:text-gold-500 transition-colors py-2 font-medium">
+                  <button
+                    className="hover:text-gold-500 transition-colors py-2 font-medium"
+                    aria-haspopup="true"
+                    aria-expanded={openIdx === index}
+                    onClick={() => setOpenIdx(openIdx === index ? null : index)}
+                  >
                     {item.label}
                   </button>
-                  <div className="absolute left-0 mt-0 w-48 bg-black-800 rounded-lg shadow-lg opacity-0 invisible group-hover:opacity-100 group-hover:visible transition-all border border-gold-500/30">
+                  <div className={`absolute left-0 mt-0 w-48 bg-black-800 rounded-lg shadow-lg transition-all border border-gold-500/30 ${openIdx === index ? 'opacity-100 visible' : 'opacity-0 invisible pointer-events-none'}`}>
                     {item.submenu.map((subitem, subindex) => (
                       <Link
                         key={subindex}
@@ -140,6 +151,8 @@ const Navbar: React.FC = () => {
         <button
           data-orb
           aria-label="القائمة"
+          aria-expanded={isOpen}
+          aria-controls="mobile-menu"
           className="lg:hidden text-2xl w-11 h-11 rounded-full flex items-center justify-center text-gold-500"
           onClick={() => setIsOpen(!isOpen)}
         >
@@ -149,7 +162,7 @@ const Navbar: React.FC = () => {
 
       {/* Mobile Menu */}
       {isOpen && (
-        <div className="lg:hidden bg-black-800 p-4 border-t border-gold-500/30 overflow-y-auto overscroll-contain" style={{ maxHeight: 'calc(100dvh - 5.5rem)' }}>
+        <div id="mobile-menu" className="lg:hidden bg-black-800 p-4 border-t border-gold-500/30 overflow-y-auto overscroll-contain" style={{ maxHeight: 'calc(100dvh - 5.5rem)' }}>
           <div className="flex gap-2 mb-4 flex-wrap">
             {externalLinks.map((link, i) => (
               <a
