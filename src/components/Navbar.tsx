@@ -24,7 +24,6 @@ const Navbar: React.FC = () => {
         { label: 'Ethereum', path: '/networks/ethereum' },
         { label: 'Polygon', path: '/networks/polygon' },
         { label: 'BNB Chain', path: '/networks/bnb' },
-        { label: 'Solana', path: '/networks/solana' },
         { label: 'المقارنة', path: '/networks/comparison' },
       ],
     },

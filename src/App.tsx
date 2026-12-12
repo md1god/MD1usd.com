@@ -21,7 +21,6 @@ const GlossaryTerms = lazy(() => import('./pages/GlossaryTerms'));
 const EthereumNetwork = lazy(() => import('./pages/EthereumNetwork'));
 const PolygonNetwork = lazy(() => import('./pages/PolygonNetwork'));
 const BNBNetwork = lazy(() => import('./pages/BNBNetwork'));
-const SolanaNetwork = lazy(() => import('./pages/SolanaNetwork'));
 const NetworkComparison = lazy(() => import('./pages/NetworkComparison'));
 const Community = lazy(() => import('./pages/Community'));
 const Ambassadors = lazy(() => import('./pages/Ambassadors'));
@@ -105,7 +104,6 @@ const AppShell: React.FC = () => {
               <Route path="/networks/ethereum" element={<EthereumNetwork />} />
               <Route path="/networks/polygon" element={<PolygonNetwork />} />
               <Route path="/networks/bnb" element={<BNBNetwork />} />
-              <Route path="/networks/solana" element={<SolanaNetwork />} />
               <Route path="/networks/comparison" element={<NetworkComparison />} />
 
               {/* Community Pages */}

@@ -14,7 +14,7 @@ const Roadmap: React.FC = () => {
       quarter: 'Q4 2024',
       title: 'التوسع',
       status: 'مكتمل',
-      items: ['✓ نشر العقد على BNB Chain', '✓ نشر البرنامج على Solana (Mainnet)', '✓ بناء منصة MDMEscrow للضمان اللامركزي'],
+      items: ['✓ نشر العقد على BNB Chain', '✓ بناء منصة MDMEscrow للضمان اللامركزي'],
     },
     {
       quarter: 'Q1 2025',

@@ -6,7 +6,6 @@ const Tokenomics: React.FC = () => {
   const reserves = [
     { label: 'Polygon / Ethereum', asset: 'USDC · LUSD', color: 'bg-gold-500' },
     { label: 'BNB Chain', asset: 'DAI', color: 'bg-blue-500' },
-    { label: 'Solana', asset: 'USDT', color: 'bg-red-500' },
   ];
 
   return (

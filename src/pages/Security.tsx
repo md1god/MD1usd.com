@@ -8,9 +8,9 @@ const Security: React.FC = () => {
   const pillars = [
     { icon: '🔐', title: 'عقود ذكية مدققة', desc: 'تم فحص عقد MD1USD عبر أدوات تدقيق آلية على منصات تداول كبرى (فحص المخاطر، الاحتيال، والسك) بالإضافة إلى مراجعة متقاطعة بعدة أدوات ذكاء اصطناعي متخصصة. النتائج قابلة للتحقق العلني لأي شخص.' },
     { icon: '🛡️', title: 'بدون صلاحيات إدارية', desc: 'العقد لا يحتوي على مفاتيح تحكم إدارية (Admin Keys) وتم التنازل عن الملكية (Ownership Renounced)، بمعنى لا يمكن لأي جهة، بما فيها الفريق، تجميد الأموال أو تعديل قواعد العقد بعد النشر.' },
-    { icon: '💯', title: 'تغطية 1:1 قابلة للتحقق', desc: 'بحسب تصميم المشروع المعلن، تُسك كل وحدة MD1USD مقابل احتياطي بنسبة 1:1 (USDC / LUSD / DAI / USDT بحسب الشبكة)، ويمكن لأي شخص التحقق من العقود والأرصدة مباشرة على البلوكتشين. هذا وصف للتصميم وليس ضمانًا بعدم وقوع مخاطر مثل ثغرات العقود أو فقدان الارتباط بالدولار.' },
+    { icon: '💯', title: 'تغطية 1:1 قابلة للتحقق', desc: 'بحسب تصميم المشروع المعلن، تُسك كل وحدة MD1USD مقابل احتياطي بنسبة 1:1 (USDC / LUSD / DAI بحسب الشبكة)، ويمكن لأي شخص التحقق من العقود والأرصدة مباشرة على البلوكتشين. هذا وصف للتصميم وليس ضمانًا بعدم وقوع مخاطر مثل ثغرات العقود أو فقدان الارتباط بالدولار.' },
     { icon: '⚡', title: 'حماية من الاحتيال', desc: 'تحقق دائماً من عناوين العقود الرسمية المذكورة في هذه الصفحة قبل أي تعامل، ولا تثق بأي عنوان يصلك عبر رسائل خاصة أو مواقع غير رسمية.' },
-    { icon: '📖', title: 'شفافية على البلوكتشين', desc: 'كل معاملة، كل عملية سك أو حرق للعملة، وكل حركة على العقد مسجلة بشكل دائم وقابل للتحقق على مستكشفات البلوكتشين العامة (Etherscan / Polygonscan / BscScan / Solana Explorer).' },
+    { icon: '📖', title: 'شفافية على البلوكتشين', desc: 'كل معاملة، كل عملية سك أو حرق للعملة، وكل حركة على العقد مسجلة بشكل دائم وقابل للتحقق على مستكشفات البلوكتشين العامة (Etherscan / Polygonscan / BscScan).' },
     { icon: '🧩', title: 'كود مفتوح المصدر', desc: 'الكود المصدري للعقود متاح للفحص العلني، بحيث يمكن لأي مطور أو باحث أمني مراجعته والتأكد من سلامته بنفسه دون الحاجة للثقة العمياء — بعكس عملات مركزية مغلقة المصدر لا يمكن لأحد خارج الجهة المصدرة فحص أكوادها.' },
   ];
 
@@ -18,7 +18,6 @@ const Security: React.FC = () => {
     { network: 'Ethereum', address: CONTRACTS.ethereum.address, explorer: explorerUrl(CONTRACTS.ethereum), dex: `https://app.uniswap.org/explore/tokens/ethereum/${CONTRACTS.ethereum.address.toLowerCase()}` },
     { network: 'Polygon', address: CONTRACTS.polygon.address, explorer: explorerUrl(CONTRACTS.polygon), dex: `https://quickswap.exchange/#/swap?outputCurrency=${CONTRACTS.polygon.address}` },
     { network: 'BNB Chain', address: CONTRACTS.bnb.address, explorer: explorerUrl(CONTRACTS.bnb), dex: `https://pancakeswap.finance/swap?outputCurrency=${CONTRACTS.bnb.address}` },
-    { network: 'Solana', address: CONTRACTS.solana.address, explorer: explorerUrl(CONTRACTS.solana), dex: `https://birdeye.so/token/${CONTRACTS.solana.address}?chain=solana` },
     { network: CONTRACTS.mdm1Governance.name, address: CONTRACTS.mdm1Governance.address, explorer: explorerUrl(CONTRACTS.mdm1Governance), dex: '' },
   ];
 

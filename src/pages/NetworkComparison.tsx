@@ -3,16 +3,16 @@ import PageHero from '../components/media/PageHero';
 
 const NetworkComparison: React.FC = () => {
   const rows = [
-    { feature: 'الحالة', eth: '✓ نشط', poly: '✓ نشط', bnb: '✓ نشط', sol: '✓ نشط' },
-    { feature: 'الضمان الداعم', eth: 'LUSD', poly: 'USDC', bnb: 'احتياطي مضمون', sol: 'قيد الإعداد' },
-    { feature: 'متوسط رسوم المعاملة', eth: 'مرتفعة نسبياً', poly: 'منخفضة جداً', bnb: 'منخفضة جداً', sol: 'شبه معدومة' },
-    { feature: 'سرعة التأكيد', eth: '~12 ثانية', poly: '~2 ثانية', bnb: '~3 ثواني', sol: '< 1 ثانية' },
-    { feature: 'أفضل استخدام', eth: 'قيمة تخزين طويلة الأمد', poly: 'استخدام يومي DeFi', bnb: 'انتشار وسيولة واسعة', sol: 'معاملات عالية التردد' },
+    { feature: 'الحالة', eth: '✓ نشط', poly: '✓ نشط', bnb: '✓ نشط' },
+    { feature: 'الضمان الداعم', eth: 'LUSD', poly: 'USDC', bnb: 'احتياطي مضمون' },
+    { feature: 'متوسط رسوم المعاملة', eth: 'مرتفعة نسبياً', poly: 'منخفضة جداً', bnb: 'منخفضة جداً' },
+    { feature: 'سرعة التأكيد', eth: '~12 ثانية', poly: '~2 ثانية', bnb: '~3 ثواني' },
+    { feature: 'أفضل استخدام', eth: 'قيمة تخزين طويلة الأمد', poly: 'استخدام يومي DeFi', bnb: 'انتشار وسيولة واسعة' },
   ];
 
   return (
     <div className="min-h-screen bg-black-950">
-      <PageHero emoji="🌐" title="مقارنة الشبكات" subtitle="اختر الشبكة المناسبة لاحتياجاتك من بين الشبكات الأربع المدعومة" />
+      <PageHero emoji="🌐" title="مقارنة الشبكات" subtitle="اختر الشبكة المناسبة لاحتياجاتك من بين الشبكات الثلاث المدعومة" />
 
       <section className="py-20 bg-black-900">
         <div className="container-custom overflow-x-auto">
@@ -23,7 +23,6 @@ const NetworkComparison: React.FC = () => {
                 <th className="p-4 text-white">Ethereum</th>
                 <th className="p-4 text-white">Polygon</th>
                 <th className="p-4 text-white">BNB Chain</th>
-                <th className="p-4 text-white">Solana</th>
               </tr>
             </thead>
             <tbody>
@@ -33,7 +32,6 @@ const NetworkComparison: React.FC = () => {
                   <td className="p-4 text-gray-300">{r.eth}</td>
                   <td className="p-4 text-gray-300">{r.poly}</td>
                   <td className="p-4 text-gray-300">{r.bnb}</td>
-                  <td className="p-4 text-gray-300">{r.sol}</td>
                 </tr>
               ))}
             </tbody>

@@ -4,7 +4,6 @@ import PageHero from '../components/media/PageHero';
 const News: React.FC = () => {
   const news = [
     { title: 'إدراج MD1USD على DexScreener و CoinMarketCap', date: 'مكتمل', tag: 'إنجاز' },
-    { title: 'نشر برنامج MD1USD على شبكة Solana (Mainnet-Beta)', date: 'مكتمل', tag: 'إنجاز' },
     { title: 'إطلاق منصة MDMEscrow للضمان اللامركزي', date: 'مكتمل', tag: 'إنجاز' },
     { title: 'مراجعة شاملة للموقع ومحتواه', date: 'يوليو 2026', tag: 'إنجاز' },
   ];

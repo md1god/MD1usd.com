@@ -8,7 +8,7 @@ const Home: React.FC = () => {
     {
       icon: '🔗',
       title: 'متعدد السلاسل',
-      description: 'Ethereum • Polygon • BNB • Solana — اختر السلسلة التي تناسبك',
+      description: 'Ethereum • Polygon • BNB — اختر السلسلة التي تناسبك',
       color: 'blue',
     },
     {

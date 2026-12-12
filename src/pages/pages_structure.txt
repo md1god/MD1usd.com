@@ -17,11 +17,10 @@
 12. SecurityBestPractices.tsx - أفضل ممارسات الأمان
 13. GlossaryTerms.tsx - قاموس المصطلحات
 
-## صفحات الشبكات (5)
+## صفحات الشبكات (4)
 14. EthereumNetwork.tsx - شبكة Ethereum
 15. PolygonNetwork.tsx - شبكة Polygon
 16. BNBNetwork.tsx - شبكة BNB
-17. SolanaNetwork.tsx - شبكة Solana
 18. NetworkComparison.tsx - مقارنة الشبكات
 
 ## صفحات المجتمع (6)

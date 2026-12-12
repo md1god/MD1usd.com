@@ -1,8 +1,9 @@
 // Fails (exit 1) if a contract address literal appears in src/ outside src/data/contracts.ts.
 import { readdirSync, readFileSync, statSync } from 'node:fs';
 import { join, relative } from 'node:path';
+import { fileURLToPath } from 'node:url';
 
-const ROOT = new URL('../src', import.meta.url).pathname;
+const ROOT = fileURLToPath(new URL('../src', import.meta.url));
 const ALLOWED = join(ROOT, 'data', 'contracts.ts');
 const RX = /0x[a-fA-F0-9]{40}|[1-9A-HJ-NP-Za-km-z]{43,44}/g;   // EVM address | base58 (Solana) address
 const SOLANA = /^[1-9A-HJ-NP-Za-km-z]{43,44}$/;
