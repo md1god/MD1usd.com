@@ -46,6 +46,9 @@ jobs:
             mkdir -p "dist/$route"
             cp dist/index.html "dist/$route/index.html"
           done
+          # The cancelled Solana deployment page must not 404: redirect old links to the network comparison.
+          mkdir -p dist/networks/solana
+          printf '%s' '<!doctype html><html lang="ar" dir="rtl"><head><meta charset="utf-8"><meta http-equiv="refresh" content="0; url=/networks/comparison/"><link rel="canonical" href="https://md1usd.com/networks/comparison/"><meta name="robots" content="noindex"><title>MD1USD — مقارنة الشبكات</title></head><body><p>تم نقل هذه الصفحة إلى <a href="/networks/comparison/">مقارنة الشبكات</a></p><script>location.replace("/networks/comparison/")</script></body></html>' > dist/networks/solana/index.html
           node scripts/generate-seo-routes.mjs
       - name: Verify optimized Crystal Core assets
         run: |
