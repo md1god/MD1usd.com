@@ -43,6 +43,7 @@ const Footer: React.FC = () => {
     { icon: '▶', label: 'YouTube', url: 'https://www.youtube.com/@MD-m1' },
     { icon: '🎵', label: 'TikTok', url: 'https://tiktok.com/@md1usd' },
     { icon: '🐙', label: 'GitHub', url: 'https://github.com/md1god/MD1usd.com' },
+    { icon: '👽', label: 'Reddit', url: 'https://www.reddit.com/user/mdm111000000/' },
   ];
 
   return (

@@ -9,6 +9,7 @@ const Community: React.FC = () => {
     { icon: '𝕏', name: 'X (Twitter)', desc: 'آخر الأخبار والإعلانات الرسمية', link: 'https://twitter.com/MDm111000000' },
     { icon: '▶', name: 'YouTube', desc: 'فيديوهات تعليمية وشروحات مصورة', link: 'https://www.youtube.com/@MD-m1' },
     { icon: '🎵', name: 'TikTok', desc: 'محتوى قصير وسريع عن المشروع', link: 'https://tiktok.com/@md1usd' },
+    { icon: '👽', name: 'Reddit', desc: 'مناقشات وأسئلة المجتمع على ريدت', link: 'https://www.reddit.com/user/mdm111000000/' },
   ];
 
   return (
