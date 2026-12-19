@@ -38,10 +38,16 @@ const Footer: React.FC = () => {
   ];
 
   const socialLinks = [
-    { icon: '𝕏', label: 'X (Twitter)', url: 'https://twitter.com/MDm111000000' },
+    { icon: '𝕏', label: 'X (Twitter)', url: 'https://x.com/MDm111000000' },
+    { icon: '📘', label: 'Facebook', url: 'https://www.facebook.com/profile.php?id=61591437517455' },
+    { icon: '📸', label: 'Instagram', url: 'https://www.instagram.com/dido5999999/' },
+    { icon: '🧵', label: 'Threads', url: 'https://www.threads.com/@dido5999999' },
     { icon: '📱', label: 'Telegram', url: 'https://t.me/md1god' },
     { icon: '▶', label: 'YouTube', url: 'https://www.youtube.com/@MD-m1' },
     { icon: '🎵', label: 'TikTok', url: 'https://tiktok.com/@md1usd' },
+    { icon: '💬', label: 'Discord', url: 'https://discord.gg/ZmGBApH48' },
+    { icon: '📌', label: 'Pinterest', url: 'https://www.pinterest.com/dido599999/' },
+    { icon: '👽', label: 'Reddit', url: 'https://www.reddit.com/user/mdm111000000/' },
     { icon: '🐙', label: 'GitHub', url: 'https://github.com/md1god/MD1usd.com' },
   ];
 
