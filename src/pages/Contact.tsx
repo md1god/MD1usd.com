@@ -21,6 +21,7 @@ const Contact: React.FC = () => {
     { label: 'تيليجرام', value: 't.me/md1god', href: 'https://t.me/md1god' },
     { label: 'X (تويتر)', value: '@MDm111000000', href: 'https://twitter.com/MDm111000000' },
     { label: 'GitHub', value: 'github.com/md1god/MD1usd.com', href: 'https://github.com/md1god/MD1usd.com' },
+    { label: 'ريدت', value: 'reddit.com/user/mdm111000000', href: 'https://www.reddit.com/user/mdm111000000/' },
   ];
 
   return (
