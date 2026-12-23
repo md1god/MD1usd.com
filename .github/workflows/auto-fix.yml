@@ -32,5 +32,5 @@ jobs:
     needs: gate
     if: needs.gate.outputs.allowed == 'true'
     permissions: { contents: write, issues: write }
-    uses: md1god/MD-automation/.github/workflows/reusable-autofix.yml@11e88efd31bb0cc67c692ca759d45d8478373df4
+    uses: md1god/MD-automation/.github/workflows/reusable-autofix.yml@195496e945f6ea1462152ebe51876e30ef93335d
     with: { build-command: npm run build }
