@@ -2,6 +2,13 @@ name: CI failure recovery
 
 on:
   workflow_run:
+    workflows:
+      - "Deploy.yml"
+      - "Rotate-theme.yml"
+      - "auto-fix.yml"
+      - "content-check.yml"
+      - "repository-maintenance-trigger.yml"
+      - "watchdog.yml"
     types: [completed]
 
 permissions:
