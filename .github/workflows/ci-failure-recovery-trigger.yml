@@ -1,14 +1,7 @@
 name: CI failure recovery
 
 on:
-  workflow_run: # zizmor: ignore[dangerous-triggers] -- no PR checkout or code execution; reads workflow-run metadata only and performs bounded infrastructure recovery.
-    workflows:
-      - "Deploy"
-      - "Rotate Games Page Theme"
-      - "Auto Fix"
-      - "Content Check"
-      - "Repository maintenance"
-      - "Watchdog"
+  workflow_run:
     types: [completed]
 
 permissions:
