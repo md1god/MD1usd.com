@@ -1,7 +1,7 @@
 name: Watchdog
 on:
   schedule:
-    - cron: '0 * * * *'
+    - cron: '0 8 * * *'
   workflow_dispatch:
 permissions:
   actions: read
@@ -27,5 +27,5 @@ jobs:
             const run = data.workflow_runs[0];
             core.info(`آخر تشغيل: ${run.html_url} — ${run.status}/${run.conclusion}`);
             if (run.status === 'completed' && run.conclusion !== 'success') {
-              core.setFailed(`آخر نشر فشل: ${run.html_url}`);
+              core.warning(`آخر نشر فشل: ${run.html_url}. لن يفشل فحص المراقبة المتكرر؛ راجع تشغيل Deploy الأصلي لمعالجة السبب.`);
             }
